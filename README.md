@@ -1,4 +1,4 @@
-# profound
+# profound-agent-skills
 
 An unofficial agent skill (`SKILL.md`) for Profound, for any AI agent that reads `SKILL.md` files or Agent Plugins packages: Claude Code, Codex, Cursor, Hermes Agent, and others. It is the `profound` tool skill for [aeo-seo](https://github.com/jbrck/aeo-seo): it pulls Profound data into files the aeo-seo skills read. It works on its own too. Every claim about how Profound behaves cites Profound's own documentation, and a checker flags when those pages change.
 
@@ -20,28 +20,28 @@ Claude Code, from the `aeo-seo` marketplace:
 
 ```
 /plugin marketplace add jbrck/aeo-seo
-/plugin install profound@aeo-seo
+/plugin install profound-agent-skills@aeo-seo
 ```
 
 Hermes Agent:
 
 ```bash
-hermes plugins install jbrck/profound --no-enable
-hermes plugins enable profound
+hermes plugins install jbrck/profound-agent-skills --no-enable
+hermes plugins enable profound-agent-skills
 ```
 
-Cursor loads Agent Plugins packages. Install from the Customize page, or clone the repo into `~/.cursor/plugins/local/profound` to load it locally.
+Cursor loads Agent Plugins packages. Install from the Customize page, or clone the repo into `~/.cursor/plugins/local/profound-agent-skills` to load it locally.
 
-Plugin loaders may prefix skill names with the plugin name (for example `profound:profound`). Cross-references in `related_skills` use the bare skill name.
+Plugin loaders may prefix skill names with the plugin name (for example `profound-agent-skills:profound`). Cross-references in `related_skills` use the bare skill name.
 
 ### As plain skills
 
 For any agent that reads `SKILL.md` folders. Symlinks keep the skills current with `git pull`:
 
 ```bash
-git clone https://github.com/jbrck/profound.git ~/profound
+git clone https://github.com/jbrck/profound-agent-skills.git ~/profound-agent-skills
 mkdir -p ~/.agents/skills
-ln -s ~/profound/skills/* ~/.agents/skills/
+ln -s ~/profound-agent-skills/skills/* ~/.agents/skills/
 ```
 
 | Agent | Skills folder |
@@ -49,7 +49,7 @@ ln -s ~/profound/skills/* ~/.agents/skills/
 | Codex | `~/.agents/skills/` |
 | Cursor | `~/.agents/skills/`, `~/.cursor/skills/`, or `~/.claude/skills/` |
 | Claude Code | `~/.claude/skills/` |
-| Hermes Agent | add `~/profound/skills` to `skills.external_dirs` |
+| Hermes Agent | add `~/profound-agent-skills/skills` to `skills.external_dirs` |
 | Anything else | whatever folder it reads skills from, or point it at `skills/` |
 
 ## Keeping it current
