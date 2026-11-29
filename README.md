@@ -6,7 +6,7 @@ An unofficial agent skill (`SKILL.md`) for Profound, for any AI agent that reads
 
 | Skill | Use it when |
 |---|---|
-| `profound` | Pulling Profound AI visibility, citation, and sentiment reports |
+| [`profound`](skills/profound/SKILL.md) | Pulling Profound AI visibility, citation, and sentiment reports |
 
 You need your own Profound account or licence. The script reads credentials from environment variables and never stores them. It is Python 3 standard library only, with offline tests next to it.
 
