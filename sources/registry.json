@@ -1,0 +1,172 @@
+{
+  "about": "Every external source the skills cite. Skills cite with [S:<id>]. tools/check_sources.py fills last_updated, fingerprint, final_url and checked_on.",
+  "sources": [
+    {
+      "id": "profound-api-intro",
+      "publisher": "Profound",
+      "title": "Profound REST API: introduction",
+      "url": "https://docs.tryprofound.com/rest-api/introduction",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "profound"
+      ],
+      "final_url": "https://docs.tryprofound.com/rest-api/introduction",
+      "last_updated": "2026-11-27",
+      "fingerprint": "sha256:d3a7ee52d322bfe7",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "profound-api-auth",
+      "publisher": "Profound",
+      "title": "Profound REST API: authentication",
+      "url": "https://docs.tryprofound.com/rest-api/authentication",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "profound"
+      ],
+      "final_url": "https://docs.tryprofound.com/rest-api/authentication",
+      "last_updated": "2026-11-27",
+      "fingerprint": "sha256:96ce024db687eb2b",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "profound-date-ranges",
+      "publisher": "Profound",
+      "title": "Profound REST API: date ranges and timezones",
+      "url": "https://docs.tryprofound.com/rest-api/date-ranges",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "profound"
+      ],
+      "final_url": "https://docs.tryprofound.com/rest-api/date-ranges",
+      "last_updated": "2026-11-12",
+      "fingerprint": "sha256:3c953f45aae5e1f0",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "profound-reports-v2",
+      "publisher": "Profound",
+      "title": "Profound v2 reports: filtering and concepts",
+      "url": "https://docs.tryprofound.com/rest-api/reports/reports-v2-overview",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "profound"
+      ],
+      "final_url": "https://docs.tryprofound.com/rest-api/reports/reports-v2-overview",
+      "last_updated": "2026-11-27",
+      "fingerprint": "sha256:fd6d609f5ebbd5c3",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "profound-visibility-v2",
+      "publisher": "Profound",
+      "title": "Profound v2 report: visibility",
+      "url": "https://docs.tryprofound.com/rest-api/reports/query-visibility-v2",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "profound"
+      ],
+      "final_url": "https://docs.tryprofound.com/rest-api/reports/query-visibility-v2",
+      "last_updated": "2026-11-12",
+      "fingerprint": "sha256:6ef5a1dcad17374d",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "profound-citations-v2",
+      "publisher": "Profound",
+      "title": "Profound v2 report: citations",
+      "url": "https://docs.tryprofound.com/rest-api/reports/query-citations-v2",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "profound"
+      ],
+      "final_url": "https://docs.tryprofound.com/rest-api/reports/query-citations-v2",
+      "last_updated": "2026-11-12",
+      "fingerprint": "sha256:877d72a2a2dbee1b",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "profound-metrics",
+      "publisher": "Profound",
+      "title": "Profound cookbook: how metrics are calculated",
+      "url": "https://docs.tryprofound.com/cookbook/metrics/how-metrics-are-calculated",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "profound"
+      ],
+      "final_url": "https://docs.tryprofound.com/cookbook/metrics/how-metrics-are-calculated",
+      "last_updated": "2026-11-27",
+      "fingerprint": "sha256:fc43082bc12bed49",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "profound-past-numbers",
+      "publisher": "Profound",
+      "title": "Profound cookbook: why past numbers change",
+      "url": "https://docs.tryprofound.com/cookbook/metrics/why-past-numbers-change",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "profound"
+      ],
+      "final_url": "https://docs.tryprofound.com/cookbook/metrics/why-past-numbers-change",
+      "last_updated": "2026-11-12",
+      "fingerprint": "sha256:3b6b11b865649123",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "profound-changelog",
+      "publisher": "Profound",
+      "title": "Profound REST API: changelog",
+      "url": "https://docs.tryprofound.com/rest-api/changelog",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "profound"
+      ],
+      "final_url": "https://docs.tryprofound.com/rest-api/changelog",
+      "last_updated": "2026-11-23",
+      "fingerprint": "sha256:2369150d23c4c376",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "profound-mcp",
+      "publisher": "Profound",
+      "title": "Profound MCP: overview",
+      "url": "https://docs.tryprofound.com/mcp/overview",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "profound",
+        "mcp"
+      ],
+      "final_url": "https://docs.tryprofound.com/mcp/overview",
+      "last_updated": "2026-10-16",
+      "fingerprint": "sha256:e7100cef33deb3dc",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "profound-mcp-auth",
+      "publisher": "Profound",
+      "title": "Profound MCP: authentication",
+      "url": "https://docs.tryprofound.com/mcp/authentication",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "profound",
+        "mcp"
+      ],
+      "final_url": "https://docs.tryprofound.com/mcp/authentication",
+      "last_updated": "2026-11-23",
+      "fingerprint": "sha256:ff6ecf81e78c6354",
+      "checked_on": "2026-11-28"
+    }
+  ]
+}
