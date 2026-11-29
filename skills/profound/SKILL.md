@@ -1,14 +1,13 @@
 ---
 name: profound
 description: "Use when pulling Profound AI visibility or citation data."
-version: 0.1.0
-author: Justin Brock (jbrck)
 license: MIT
-platforms: [linux, macos, windows]
+compatibility: A Profound Enterprise API key in PROFOUND_API_KEY; Python 3 (standard library); web access.
 metadata:
-  hermes:
-    tags: [aeo, profound, ai-visibility, citations, share-of-voice, api, mcp]
-    related_skills: [ai-answer-audit, search-program, brand-facts, ai-crawler-access]
+  author: Justin Brock (jbrck)
+  version: 0.2.0
+  tags: aeo, profound, ai-visibility, citations, share-of-voice, api, mcp
+  related_skills: ai-answer-audit, search-program, brand-facts, ai-crawler-access
 ---
 
 # Profound
@@ -25,7 +24,7 @@ Don't use for: your own sampled answers (`ai-answer-audit`), AI bot access and l
 - The Profound REST API and MCP server are on the Enterprise plan [S:profound-api-intro] [S:profound-mcp].
 - Each API key is a personal token created in Settings, Account, Profound API. It is shown once and can have an expiry date. Requests are attributed to the key's owner and reach only organizations that user belongs to [S:profound-api-auth]. The user puts it in `PROFOUND_API_KEY`; never write it to a file or a message.
 - API basics: base URL `https://api.tryprofound.com`, `X-API-Key` header, 600 requests an hour per key by default, `X-RateLimit-*` headers on every response, and HTTP 429 with `Retry-After` when over [S:profound-api-intro].
-- MCP: hosted at `https://mcp.tryprofound.com/mcp`; OAuth 2.1 is recommended, and a Bearer API key works for service setups [S:profound-mcp] [S:profound-mcp-auth]. Its tools can also create, disable, and delete prompts, run Workflows, and write documents [S:profound-mcp]. Add it to Hermes only with approval, with `trust: untrusted`, and never change prompts or Workflows without the user approving that change in chat.
+- MCP: hosted at `https://mcp.tryprofound.com/mcp`; OAuth 2.1 is recommended, and a Bearer API key works for service setups [S:profound-mcp] [S:profound-mcp-auth]. Its tools can also create, disable, and delete prompts, run Workflows, and write documents [S:profound-mcp]. Connect it only with the user's approval, have the agent ask before every tool call that writes or spends, and never change prompts or Workflows without the user approving that change in chat.
 
 ## How Profound counts
 - Answer Engine Insights reports need a `category_id` plus `start_date` and `end_date` [S:profound-api-intro]. Category, model, region, persona, and asset ids come from the `/v1/org/*` endpoints; v2 accepts names or UUIDs in filters [S:profound-reports-v2].
@@ -35,7 +34,7 @@ Don't use for: your own sampled answers (`ai-answer-audit`), AI bot access and l
 - Past numbers change. Answers are stored once, but topics, tags, and brands are applied from the current configuration on every request, so editing the setup changes history [S:profound-past-numbers]. Save every pull with its fetch date, and log configuration changes in the engagement notes.
 
 ## How to Run
-Set `S=<skill_dir>/scripts` from `skill_view`; run from the engagement folder with `terminal`.
+Set `S` to this skill's `scripts` folder and run these from the engagement folder in a shell.
 
 | Command | Does |
 |---|---|
@@ -61,7 +60,7 @@ The script pages with `info.next_cursor`, 50 rows a page, 6 seconds apart, and s
 - Read the changelog on every source review; v1 and v2 endpoints coexist [S:profound-changelog] [S:profound-api-intro].
 
 ## Verification
-- `terminal(command="cd $S && pytest -q")` passes.
+- `cd $S && pytest -q` passes.
 - Live check with a key: `python3 $S/profound_api.py categories` exits 0 and lists at least one category.
 
 ## Sources

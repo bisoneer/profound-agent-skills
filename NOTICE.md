@@ -10,7 +10,9 @@ Facts about Profound come from Profound's own documentation, listed with URLs an
 
 | Path | What it is |
 |---|---|
-| `skills/seo-tools/profound/` | The skill, its script, and tests |
+| `skills/profound/` | The skill, its script, and tests |
+| `plugin.json` | Agent Plugins 1.0.0 manifest |
+| `.claude-plugin/plugin.json` | Claude Code plugin manifest |
 | `sources/registry.json` | Every cited source, with the date it was last checked |
 | `tools/check_sources.py` | Flags sources that changed since they were last read |
 | `tools/validate_skills.py` | Checks frontmatter, citations, and private strings |
