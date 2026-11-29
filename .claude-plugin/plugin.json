@@ -1,13 +1,13 @@
 {
-  "name": "aeo-seo-profound",
-  "version": "0.2.0",
+  "name": "profound",
+  "version": "0.3.0",
   "description": "Profound skill for AI agents: AI visibility and citation reports. Tool skill for aeo-seo.",
   "author": {
     "name": "Justin Brock",
     "url": "https://github.com/jbrck"
   },
-  "homepage": "https://github.com/jbrck/aeo-seo-profound",
-  "repository": "https://github.com/jbrck/aeo-seo-profound",
+  "homepage": "https://github.com/jbrck/profound",
+  "repository": "https://github.com/jbrck/profound",
   "license": "MIT",
   "keywords": [
     "aeo",
