@@ -5,12 +5,14 @@ license: MIT
 compatibility: A Profound Enterprise API key in PROFOUND_API_KEY; Python 3 (standard library); web access.
 metadata:
   author: Justin Brock (jbrck)
-  version: 0.2.0
+  version: 0.2.1
   tags: aeo, profound, ai-visibility, citations, share-of-voice, api, mcp
   related_skills: ai-answer-audit, search-program, brand-facts, ai-crawler-access
 ---
 
 # Profound
+
+**In plain terms:** Pulls reports from Profound, a paid service that asks AI assistants a fixed set of questions on a schedule and tracks how often they mention and recommend your brand.
 
 Pulls Profound's Answer Engine Insights reports: visibility score, share of voice, average position, citations, sentiment, and query fan-outs. Profound runs its own prompt panel across AI engines, so its numbers are a vendor's sampled measurement, not a rank. Report them next to `ai-answer-audit` results and never merge the two.
 
