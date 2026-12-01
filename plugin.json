@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "profound-agent-skills",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "description": "Profound skill for AI agents: AI visibility and citation reports. Tool skill for ai-seo.",
   "author": {
     "name": "Justin Brock",
