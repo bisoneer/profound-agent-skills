@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.2 - 2026-11-30
+- `tools/check_sources.py`: decodes gzip a server sends without being asked, and ignores digit runs of 15 or more in fingerprints (per-request tokens). Both made unchanged pages show as CHANGED.
+- `sources/registry.json`: baseline re-recorded on 2026-11-30 with the new fingerprint method.
+- `profound` 0.2.2: keys limited to some categories return `403` for the others.
+
 ## 0.4.1 - 2026-11-30
 - README opens with a plain-English section: what the project does, who it is for, what you need, and what each skill does in everyday words. Each technical section starts with a one-line summary. Every `SKILL.md` has an "In plain terms" line under its title.
 

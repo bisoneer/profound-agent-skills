@@ -13,8 +13,8 @@
       ],
       "final_url": "https://docs.tryprofound.com/rest-api/introduction",
       "last_updated": "2026-11-27",
-      "fingerprint": "sha256:d3a7ee52d322bfe7",
-      "checked_on": "2026-11-28"
+      "fingerprint": "sha256:98d876705239ae5f",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "profound-api-auth",
@@ -27,9 +27,9 @@
         "profound"
       ],
       "final_url": "https://docs.tryprofound.com/rest-api/authentication",
-      "last_updated": "2026-11-27",
-      "fingerprint": "sha256:96ce024db687eb2b",
-      "checked_on": "2026-11-28"
+      "last_updated": "2026-11-30",
+      "fingerprint": "sha256:d574da9f381a1796",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "profound-date-ranges",
@@ -42,9 +42,9 @@
         "profound"
       ],
       "final_url": "https://docs.tryprofound.com/rest-api/date-ranges",
-      "last_updated": "2026-11-12",
-      "fingerprint": "sha256:3c953f45aae5e1f0",
-      "checked_on": "2026-11-28"
+      "last_updated": "2026-11-30",
+      "fingerprint": "sha256:240d343ff3efc4c7",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "profound-reports-v2",
@@ -58,8 +58,8 @@
       ],
       "final_url": "https://docs.tryprofound.com/rest-api/reports/reports-v2-overview",
       "last_updated": "2026-11-27",
-      "fingerprint": "sha256:fd6d609f5ebbd5c3",
-      "checked_on": "2026-11-28"
+      "fingerprint": "sha256:4c2357d2a8fe107c",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "profound-visibility-v2",
@@ -73,8 +73,8 @@
       ],
       "final_url": "https://docs.tryprofound.com/rest-api/reports/query-visibility-v2",
       "last_updated": "2026-11-12",
-      "fingerprint": "sha256:6ef5a1dcad17374d",
-      "checked_on": "2026-11-28"
+      "fingerprint": "sha256:a80c3fd381779480",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "profound-citations-v2",
@@ -88,8 +88,8 @@
       ],
       "final_url": "https://docs.tryprofound.com/rest-api/reports/query-citations-v2",
       "last_updated": "2026-11-12",
-      "fingerprint": "sha256:877d72a2a2dbee1b",
-      "checked_on": "2026-11-28"
+      "fingerprint": "sha256:0863485237c79bb7",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "profound-metrics",
@@ -103,8 +103,8 @@
       ],
       "final_url": "https://docs.tryprofound.com/cookbook/metrics/how-metrics-are-calculated",
       "last_updated": "2026-11-27",
-      "fingerprint": "sha256:fc43082bc12bed49",
-      "checked_on": "2026-11-28"
+      "fingerprint": "sha256:d3560bf926876029",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "profound-past-numbers",
@@ -118,8 +118,8 @@
       ],
       "final_url": "https://docs.tryprofound.com/cookbook/metrics/why-past-numbers-change",
       "last_updated": "2026-11-12",
-      "fingerprint": "sha256:3b6b11b865649123",
-      "checked_on": "2026-11-28"
+      "fingerprint": "sha256:daf7ac5501d67dd1",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "profound-changelog",
@@ -133,8 +133,8 @@
       ],
       "final_url": "https://docs.tryprofound.com/rest-api/changelog",
       "last_updated": "2026-11-23",
-      "fingerprint": "sha256:2369150d23c4c376",
-      "checked_on": "2026-11-28"
+      "fingerprint": "sha256:0d85678d0b68f8e6",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "profound-mcp",
@@ -149,8 +149,8 @@
       ],
       "final_url": "https://docs.tryprofound.com/mcp/overview",
       "last_updated": "2026-10-16",
-      "fingerprint": "sha256:e7100cef33deb3dc",
-      "checked_on": "2026-11-28"
+      "fingerprint": "sha256:add548e8169db754",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "profound-mcp-auth",
@@ -165,8 +165,8 @@
       ],
       "final_url": "https://docs.tryprofound.com/mcp/authentication",
       "last_updated": "2026-11-23",
-      "fingerprint": "sha256:ff6ecf81e78c6354",
-      "checked_on": "2026-11-28"
+      "fingerprint": "sha256:41660f4c4ea049cd",
+      "checked_on": "2026-11-30"
     }
   ]
 }

@@ -5,7 +5,7 @@ license: MIT
 compatibility: A Profound Enterprise API key in PROFOUND_API_KEY; Python 3 (standard library); web access.
 metadata:
   author: Justin Brock (jbrck)
-  version: 0.2.1
+  version: 0.2.2
   tags: aeo, profound, ai-visibility, citations, share-of-voice, api, mcp
   related_skills: ai-answer-audit, search-program, brand-facts, ai-crawler-access
 ---
@@ -24,7 +24,7 @@ Don't use for: your own sampled answers (`ai-answer-audit`), AI bot access and l
 
 ## Prerequisites
 - The Profound REST API and MCP server are on the Enterprise plan [S:profound-api-intro] [S:profound-mcp].
-- Each API key is a personal token created in Settings, Account, Profound API. It is shown once and can have an expiry date. Requests are attributed to the key's owner and reach only organizations that user belongs to [S:profound-api-auth]. The user puts it in `PROFOUND_API_KEY`; never write it to a file or a message.
+- Each API key is a personal token created in Settings, Account, Profound API. It is shown once and can have an expiry date. Requests are attributed to the key's owner and reach only organizations that user belongs to; a user limited to some categories gets `403` for the others [S:profound-api-auth]. The user puts it in `PROFOUND_API_KEY`; never write it to a file or a message.
 - API basics: base URL `https://api.tryprofound.com`, `X-API-Key` header, 600 requests an hour per key by default, `X-RateLimit-*` headers on every response, and HTTP 429 with `Retry-After` when over [S:profound-api-intro].
 - MCP: hosted at `https://mcp.tryprofound.com/mcp`; OAuth 2.1 is recommended, and a Bearer API key works for service setups [S:profound-mcp] [S:profound-mcp-auth]. Its tools can also create, disable, and delete prompts, run Workflows, and write documents [S:profound-mcp]. Connect it only with the user's approval, have the agent ask before every tool call that writes or spends, and never change prompts or Workflows without the user approving that change in chat.
 
