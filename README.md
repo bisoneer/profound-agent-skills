@@ -1,7 +1,5 @@
 # profound-agent-skills
 
-## What this does, in plain English
-
 Profound is a paid service that asks AI assistants such as ChatGPT, Perplexity, and Google's AI the same set of questions on a schedule, and reports how often each brand is mentioned, which websites the answers link to, and whether the answers are positive or negative.
 
 This skill teaches an AI assistant that can work on your computer, such as Claude Code, Cursor, Codex, or Hermes Agent, how to use Profound for you. It pulls those reports for you and saves them so they can be compared with your own checks. You need Profound's Enterprise plan, which is the plan that includes API access, and an API key from your Profound settings.
