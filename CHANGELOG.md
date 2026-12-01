@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.3 - 2026-12-01
+- The core repo and its marketplace are now `ai-seo` (formerly `aeo-seo`); links and install commands updated. Install with `/plugin marketplace add jbrck/ai-seo` then `/plugin install profound-agent-skills@ai-seo`.
+
 ## 0.4.2 - 2026-11-30
 - `tools/check_sources.py`: decodes gzip a server sends without being asked, and ignores digit runs of 15 or more in fingerprints (per-request tokens). Both made unchanged pages show as CHANGED.
 - `sources/registry.json`: baseline re-recorded on 2026-11-30 with the new fingerprint method.
