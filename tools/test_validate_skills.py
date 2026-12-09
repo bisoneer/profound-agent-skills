@@ -30,7 +30,7 @@ The [upstream](https://github.com/example/upstream) project gave me the idea for
 
 
 PLUGIN = {"$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json", "name": "demo-plugin",
-          "version": "0.1.0", "description": "Demo.", "author": {"name": "Justin Brock", "url": "https://github.com/bisoneer"},
+          "version": "0.1.0", "description": "Demo.", "author": {"name": "bisoneer", "url": "https://github.com/bisoneer"},
           "license": "MIT"}
 
 
@@ -155,7 +155,7 @@ def test_plugin_manifest_follows_agent_plugins_schema(tmp_path):
     assert "plugin.json: version must be semver" in errs
     assert "plugin.json: license must be MIT" in errs
     assert "plugin.json: author may contain only name, email, url" in errs
-    assert "plugin.json: author.name must be 'Justin Brock'" in errs
+    assert "plugin.json: author.name must be 'bisoneer'" in errs
 
 
 def test_claude_manifest_matches_plugin(tmp_path):

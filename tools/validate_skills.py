@@ -196,8 +196,8 @@ def check_plugin(root):
     author = plugin.get("author") if isinstance(plugin.get("author"), dict) else {}
     if set(author) - {"name", "email", "url"}:
         errs.append("plugin.json: author may contain only name, email, url")
-    if author.get("name") != "Justin Brock":
-        errs.append("plugin.json: author.name must be 'Justin Brock'")
+    if author.get("name") != "bisoneer":
+        errs.append("plugin.json: author.name must be 'bisoneer'")
     claude_path = root / ".claude-plugin" / "plugin.json"
     if not claude_path.is_file():
         return errs + [".claude-plugin/plugin.json: missing (Claude Code manifest)"]

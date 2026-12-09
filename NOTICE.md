@@ -1,6 +1,6 @@
 # Notice
 
-This repository is an original skill written by Justin Brock. The skill text, script, tests, and tools were written for it; nothing was copied from another project.
+This repository is an original skill written by bisoneer. The skill text, script, tests, and tools were written for it; nothing was copied from another project.
 
 ## Documentation sources
 
