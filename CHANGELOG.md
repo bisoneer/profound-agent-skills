@@ -13,7 +13,7 @@
 - README wording made plainer: the repeated "In short:" label at the top of each section is gone, and the sentence stays.
 
 ## 0.4.3 - 2026-12-01
-- The core repo and its marketplace are now `ai-seo` (formerly `aeo-seo`); links and install commands updated. Install with `/plugin marketplace add jbrck/ai-seo` then `/plugin install profound-agent-skills@ai-seo`.
+- The core repo and its marketplace are now `ai-seo` (formerly `aeo-seo`); links and install commands updated. Install with `/plugin marketplace add bisoneer/ai-seo` then `/plugin install profound-agent-skills@ai-seo`.
 
 ## 0.4.2 - 2026-11-30
 - `tools/check_sources.py`: decodes gzip a server sends without being asked, and ignores digit runs of 15 or more in fingerprints (per-request tokens). Both made unchanged pages show as CHANGED.

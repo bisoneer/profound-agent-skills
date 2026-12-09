@@ -30,7 +30,7 @@ The [upstream](https://github.com/example/upstream) project gave me the idea for
 
 
 PLUGIN = {"$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json", "name": "demo-plugin",
-          "version": "0.1.0", "description": "Demo.", "author": {"name": "Justin Brock", "url": "https://github.com/jbrck"},
+          "version": "0.1.0", "description": "Demo.", "author": {"name": "Justin Brock", "url": "https://github.com/bisoneer"},
           "license": "MIT"}
 
 
