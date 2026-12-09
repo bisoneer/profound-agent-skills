@@ -4,7 +4,7 @@ description: "Use when pulling Profound AI visibility or citation data."
 license: MIT
 compatibility: A Profound Enterprise API key in PROFOUND_API_KEY; Python 3 (standard library); web access.
 metadata:
-  author: Justin Brock (jbrck)
+  author: bisoneer
   version: 0.2.2
   tags: aeo, profound, ai-visibility, citations, share-of-voice, api, mcp
   related_skills: ai-answer-audit, search-program, brand-facts, ai-crawler-access

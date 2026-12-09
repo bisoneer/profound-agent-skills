@@ -7,7 +7,7 @@ Checks:
   - frontmatter uses only Agent Skills spec top-level fields (name, description, license,
     compatibility, metadata, allowed-tools); name == folder; description starts "Use when",
     ends ".", <= 60 chars; license MIT; compatibility 1 to 500 chars when present;
-    metadata.author 'Justin Brock (jbrck)'; metadata.version semver; block style only (strict
+    metadata.author 'bisoneer'; metadata.version semver; block style only (strict
     YAML parsers such as the spec's skills-ref reject [...] and {...})
   - skills sit directly in skills/<name>/ (Agent Plugins loaders do not search deeper)
   - plugin.json follows Agent Plugins 1.0.0; .claude-plugin/plugin.json matches it
@@ -39,7 +39,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CITE = re.compile(r"\[S:([a-z0-9][a-z0-9-]*)\]")
 SEMVER = re.compile(r"^\d+\.\d+\.\d+$")
 PROVENANCE = re.compile(r"^([\w.-]+/[\w.-]+):(\S+) \((.+)\)$")
-AUTHOR = "Justin Brock (jbrck)"
+AUTHOR = "bisoneer"
 PLUGIN_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
 PLUGIN_FIELDS = {"$schema", "name", "version", "description", "author", "homepage", "repository", "license",
                  "keywords", "extensions"}

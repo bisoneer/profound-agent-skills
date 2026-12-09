@@ -11,7 +11,7 @@ description: "Use when testing the validator. Check it."
 license: MIT
 compatibility: "Python 3 standard library."
 metadata:
-  author: Justin Brock (jbrck)
+  author: bisoneer
   version: "0.1.0"
   provenance: "example/upstream:skills/x/SKILL.md (section order)"
 ---
@@ -122,8 +122,8 @@ def test_duplicate_registry_ids(tmp_path):
 
 
 def test_author_must_be_justin(tmp_path):
-    errs, _ = v.validate(make_repo(tmp_path, skill=GOOD.replace("Justin Brock (jbrck)", "Hermes Agent")))
-    assert "demo-skill: author must be 'Justin Brock (jbrck)'" in errs
+    errs, _ = v.validate(make_repo(tmp_path, skill=GOOD.replace("bisoneer", "Hermes Agent")))
+    assert "demo-skill: author must be 'bisoneer'" in errs
 
 
 def test_nested_skill_folders_rejected(tmp_path):
@@ -193,7 +193,7 @@ def test_no_agent_specific_tool_names(tmp_path):
 
 
 def test_frontmatter_block_style_only(tmp_path):
-    skill = GOOD.replace("  author: Justin Brock (jbrck)\n", "  author: Justin Brock (jbrck)\n  tags: [seo, aeo]\n")
+    skill = GOOD.replace("  author: bisoneer\n", "  author: bisoneer\n  tags: [seo, aeo]\n")
     errs, _ = v.validate(make_repo(tmp_path, skill=skill))
     assert "demo-skill: frontmatter uses flow style ([...] or {...}); strict Agent Skills parsers reject it" in errs
 
